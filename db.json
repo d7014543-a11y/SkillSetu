@@ -1,0 +1,58 @@
+{
+  "skills": [
+    {
+      "id": "1",
+      "fullName": "Arun Kumar",
+      "category": "Technology",
+      "description": "Learn the basics of HTML, CSS and JavaScript for building websites.",
+      "availability": "Monday and Wednesday, 9 AM - 11 AM",
+      "location": "Chennai",
+      "contact": "9000000001"
+    },
+    {
+      "id": "2",
+      "fullName": "Priya Sharma",
+      "category": "Design",
+      "description": "Explore color, layout and simple user interface design principles.",
+      "availability": "Tuesday and Thursday, 2 PM - 4 PM",
+      "location": "Chennai",
+      "contact": "9000000002"
+    },
+    {
+      "id": "3",
+      "fullName": "Rahul Menon",
+      "category": "Technology",
+      "description": "Understand spreadsheet data and introductory data analysis.",
+      "availability": "Saturday, 10 AM - 1 PM",
+      "location": "Coimbatore",
+      "contact": "9000000003"
+    },
+    {
+      "id": "4",
+      "fullName": "Meena Raj",
+      "category": "Education",
+      "description": "Practice spoken English, vocabulary and everyday conversation.",
+      "availability": "Monday to Friday, 6 PM - 8 PM",
+      "location": "Madurai",
+      "contact": "9000000004"
+    },
+    {
+      "id": "5",
+      "fullName": "Karthik S",
+      "category": "Arts",
+      "description": "Learn beginner pencil sketching and drawing techniques.",
+      "availability": "Sunday, 9 AM - 12 PM",
+      "location": "Salem",
+      "contact": "9000000005"
+    },
+    {
+      "id": "6",
+      "fullName": "Divya Lakshmi",
+      "category": "Lifestyle",
+      "description": "Learn simple home gardening and basic plant care.",
+      "availability": "Saturday and Sunday, 4 PM - 6 PM",
+      "location": "Tiruchirappalli",
+      "contact": "9000000006"
+    }
+  ]
+}
